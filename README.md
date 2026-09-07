@@ -28,6 +28,7 @@ Plugins are managed with [lazy.nvim](https://github.com/folke/lazy.nvim).
 |---|---|
 | [nord.nvim](https://github.com/gbprod/nord.nvim) | Nord colorscheme |
 | [catppuccin](https://github.com/catppuccin/nvim) | Catppuccin colorscheme |
+| [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) | Tokyonight colorscheme |
 
 ## Options
 
