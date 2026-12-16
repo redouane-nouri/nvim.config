@@ -9,6 +9,7 @@ return {
 				lua = { "stylua" },
 				javascript = { "prettier" },
 				typescript = { "prettier" },
+				sql = { "sqruff" },
 			},
 			format_on_save = {
 				timeout_ms = 1000,

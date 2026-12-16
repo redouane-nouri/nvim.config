@@ -16,6 +16,7 @@ return {
 				"bashls",
 				"yamlls",
 				"nginx_language_server",
+				"sqls",
 			},
 		},
 		dependencies = {
@@ -32,6 +33,7 @@ return {
 				"clang-format",
 				"stylua",
 				"prettier",
+				"sqruff",
 			},
 		},
 	},
